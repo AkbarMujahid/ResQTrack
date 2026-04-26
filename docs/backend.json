@@ -1,0 +1,308 @@
+
+{
+  "entities": {
+    "UserProfile": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserProfile",
+      "type": "object",
+      "description": "Represents a user profile in the ResQtrack application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the UserProfile entity."
+        },
+        "firebaseUserId": {
+          "type": "string",
+          "description": "The user's unique ID from Firebase Authentication."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's full name."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address.",
+          "format": "email"
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "The user's phone number."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "URL or base64 data for the user's profile photo."
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "user",
+            "responder",
+            "admin"
+          ],
+          "description": "The user's role in the system."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the user profile was created."
+        },
+        "referralCode": {
+          "type": "string",
+          "description": "A unique code a user can share with guardians."
+        },
+        "lastStatus": {
+          "type": "object",
+          "properties": {
+            "batteryLevel": { "type": "number" },
+            "latitude": { "type": "number" },
+            "longitude": { "type": "number" },
+            "updatedAt": { "type": "string", "format": "date-time" }
+          }
+        }
+      },
+      "required": [
+        "firebaseUserId",
+        "name",
+        "email",
+        "createdAt"
+      ]
+    },
+    "TrustedContact": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "TrustedContact",
+      "type": "object",
+      "description": "Represents a trusted contact for the user to be notified during emergencies.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the trusted contact."
+        },
+        "phone": {
+          "type": "string",
+          "description": "The phone number of the trusted contact."
+        },
+        "email": {
+          "type": "string",
+          "description": "The email of the trusted contact.",
+          "format": "email"
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "URL for the contact's avatar image."
+        }
+      },
+      "required": [
+        "name",
+        "phone",
+        "email"
+      ]
+    },
+    "Guardian": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Guardian",
+      "type": "object",
+      "description": "Represents a guardian connected to a user.",
+      "properties": {
+        "guardianUserId": {
+          "type": "string",
+          "description": "The Firebase UID of the guardian."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the guardian."
+        },
+        "email": {
+          "type": "string",
+          "description": "The email of the guardian.",
+          "format": "email"
+        },
+        "connectedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the connection was made."
+        }
+      },
+      "required": [
+        "guardianUserId",
+        "name",
+        "email",
+        "connectedAt"
+      ]
+    },
+    "MonitoredUser": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MonitoredUser",
+      "type": "object",
+      "description": "Represents a user that a guardian is monitoring.",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "The Firebase UID of the monitored user."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the monitored user."
+        },
+        "email": {
+          "type": "string",
+          "description": "The email of the monitored user.",
+          "format": "email"
+        },
+        "connectedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The timestamp when the connection was made."
+        }
+      },
+      "required": [
+        "userId",
+        "name",
+        "email",
+        "connectedAt"
+      ]
+    },
+    "EmergencyEvent": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "EmergencyEvent",
+      "type": "object",
+      "description": "Represents an emergency event triggered by the user.",
+      "properties": {
+        "timestamp": {
+          "type": "string",
+          "description": "The date and time when the emergency event was triggered.",
+          "format": "date-time"
+        },
+        "latitude": {
+          "type": "number",
+          "description": "The latitude of the emergency event location."
+        },
+        "longitude": {
+          "type": "number",
+          "description": "The longitude of the emergency event location."
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "active",
+            "resolved"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "description": "Optional message from the user describing the emergency."
+        },
+        "mediaUrl": {
+            "type": "string",
+            "description": "URL to the captured photo or audio log."
+        },
+        "aiAnalysis": {
+          "type": "object",
+          "description": "Stores the analysis from the AI diagnostician.",
+          "properties": {
+            "emergencyType": {
+              "type": "string",
+              "enum": [
+                "Medical",
+                "Accident",
+                "Assault",
+                "Fire",
+                "Disaster",
+                "Other"
+              ]
+            },
+            "urgency": {
+              "type": "string",
+              "enum": [
+                "Low",
+                "Medium",
+                "High",
+                "Critical"
+              ]
+            },
+            "isFalseAlarm": {
+              "type": "boolean"
+            },
+            "confidenceScore": {
+              "type": "number"
+            },
+            "advice": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "required": [
+        "timestamp",
+        "latitude",
+        "longitude",
+        "status"
+      ]
+    },
+    "SafetyGuide": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "SafetyGuide",
+      "type": "object",
+      "description": "A dynamic safety guide for emergency situations.",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "severity": { "type": "string", "enum": ["Info", "Warning", "Critical"] },
+        "steps": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "keywords": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "youtubeId": { "type": "string" },
+        "icon": { "type": "string" }
+      },
+      "required": ["title", "steps", "category"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "email"
+    ]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Stores user profile information. The 'userId' parameter corresponds to the Firebase Authentication UID."
+    },
+    "/users/{userId}/trustedContacts/{contactId}": {
+      "schema": {
+        "$ref": "#/entities/TrustedContact"
+      },
+      "description": "Stores trusted contacts associated with a user."
+    },
+    "/users/{userId}/emergencyEvents/{eventId}": {
+      "schema": {
+        "$ref": "#/entities/EmergencyEvent"
+      },
+      "description": "Stores emergency events triggered by a user."
+    },
+    "/users/{userId}/guardians/{guardianId}": {
+      "schema": {
+        "$ref": "#/entities/Guardian"
+      },
+      "description": "Stores guardians connected to a user. The document ID is the guardian's UID."
+    },
+    "/users/{userId}/monitoredUsers/{monitoredUserId}": {
+      "schema": {
+        "$ref": "#/entities/MonitoredUser"
+      },
+      "description": "Stores a list of users that this user is a guardian for. The 'userId' is the guardian's UID."
+    },
+    "/safetyGuides/{guideId}": {
+      "schema": {
+        "$ref": "#/entities/SafetyGuide"
+      },
+      "description": "Stores dynamic AI-powered safety guides."
+    }
+  }
+}

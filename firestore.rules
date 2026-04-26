@@ -1,0 +1,67 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    
+    function isGuardianOf(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)/guardians/$(request.auth.uid));
+    }
+
+    // Rules for the 'safetyGuides' collection
+    match /safetyGuides/{guideId} {
+      allow read, list: if isSignedIn();
+      // Allow creation so the prototype's "Seed 100 Guides" button functions correctly.
+      // In a production environment, this would typically be restricted to 'admin' roles.
+      allow create, update, delete: if isSignedIn();
+    }
+
+    // Rules for the 'users' collection
+    match /users/{userId} {
+      // Allow searching for users by referral code
+      allow read, list: if isSignedIn();
+      
+      // Only the owner can update their own profile data (like referralCode or name)
+      allow update: if isSignedIn() && request.auth.uid == userId;
+      
+      // Allow profile creation during registration
+      allow create: if isSignedIn() && request.auth.uid == userId;
+
+      // Rules for the 'trustedContacts' subcollection
+      match /trustedContacts/{contactId} {
+        allow read, list, create, update, delete: if isSignedIn() && request.auth.uid == userId;
+      }
+
+      // Rules for the 'emergencyEvents' subcollection
+      match /emergencyEvents/{eventId} {
+        // Owner can do anything with their own events.
+        allow read, list, create, update, delete: if isSignedIn() && request.auth.uid == userId;
+        
+        // Guardians can read events of monitored users
+        allow read, list: if isSignedIn() && isGuardianOf(userId);
+        
+        // Responders and Admins can read/list events (requires profile check).
+        allow read, list: if isSignedIn() && (
+          get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['responder', 'admin']
+        );
+      }
+      
+      // Rules for the 'guardians' subcollection (inside the monitored user's document)
+      match /guardians/{guardianId} {
+        // The owner of the profile and the guardian themselves can read/delete the connection
+        allow list, read, delete: if isSignedIn() && (request.auth.uid == userId || request.auth.uid == guardianId);
+        
+        // Any signed-in user can add themselves as a guardian if they have the target user's UID
+        allow create: if isSignedIn() && request.auth.uid == guardianId;
+      }
+
+      // Rules for the 'monitoredUsers' subcollection (inside the guardian's document)
+      match /monitoredUsers/{monitoredUserId} {
+        allow read, list, create, delete: if isSignedIn() && request.auth.uid == userId;
+      }
+    }
+  }
+}

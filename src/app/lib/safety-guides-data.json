@@ -1,0 +1,1280 @@
+
+[
+  {
+    "title": "Heart Attack",
+    "keywords": ["chest pain", "heart attack", "cardiac arrest", "arm pain", "shortness of breath"],
+    "steps": [
+      "Call emergency services immediately.",
+      "Have the person sit down, rest, and try to stay calm.",
+      "Loosen any tight clothing.",
+      "Ask if they take chest pain medication, such as nitroglycerin.",
+      "Give aspirin if available and not allergic.",
+      "Begin CPR if the person becomes unconscious."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Choking (Adult)",
+    "keywords": ["choking", "can't breathe", "obstruction", "heimlich maneuver"],
+    "steps": [
+      "Ask 'Are you choking?' to confirm.",
+      "Give 5 back blows between the shoulder blades with the heel of your hand.",
+      "Perform 5 abdominal thrusts (Heimlich maneuver).",
+      "Repeat the 5-and-5 cycle until the object is forced out.",
+      "If the person becomes unconscious, start CPR."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Severe Bleeding",
+    "keywords": ["bleeding", "heavy blood", "wound", "cut", "hemorrhage"],
+    "steps": [
+      "Apply direct pressure to the wound with a clean cloth or bandage.",
+      "Maintain pressure until the bleeding stops.",
+      "If blood soaks through, add more bandages on top; do not remove the first one.",
+      "Elevate the injured limb above the level of the heart if possible.",
+      "Use a tourniquet only if bleeding is life-threatening and cannot be controlled."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "House Fire Evacuation",
+    "keywords": ["house fire", "smoke", "fire in building", "evacuate", "escape"],
+    "steps": [
+      "Get out immediately; do not stop to collect belongings.",
+      "Stay low to the floor to avoid inhaling smoke.",
+      "Feel door handles with the back of your hand; if hot, do not open.",
+      "Use stairs, never the elevator.",
+      "Once outside, stay outside and call emergency services."
+    ],
+    "severity": "high",
+    "category": "fire"
+  },
+  {
+    "title": "Earthquake (During)",
+    "keywords": ["earthquake", "shaking", "ground moving", "tremor"],
+    "steps": [
+      "Drop down onto your hands and knees.",
+      "Cover your head and neck under a sturdy table or desk.",
+      "Hold on to your shelter until the shaking stops.",
+      "Stay away from windows, glass, and heavy furniture.",
+      "If outdoors, move to an open area away from buildings and power lines."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Stuck in an Elevator",
+    "keywords": ["stuck elevator", "elevator stuck", "lift malfunction"],
+    "steps": [
+      "Stay calm and do not attempt to pry the doors open.",
+      "Press the 'Alarm' or 'Call' button to notify building security.",
+      "Use the emergency phone if available.",
+      "Wait for professional help to arrive; do not climb out.",
+      "Sit on the floor if the wait is long to stay comfortable."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Being Followed (Walking)",
+    "keywords": ["being followed", "someone following me", "stalker", "unsafe"],
+    "steps": [
+      "Trust your gut and stay alert.",
+      "Cross the street or change your pace to see if they follow.",
+      "Head toward a well-lit, crowded area or an open business.",
+      "Do not go home or to your car if you are being followed.",
+      "Call a friend or emergency services while heading to safety."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Lost in a Forest",
+    "keywords": ["lost forest", "lost in woods", "hiking emergency", "stranded"],
+    "steps": [
+      "Stop, Sit, Think, and Observe (S.T.O.P).",
+      "Stay in one place; it makes you easier to find.",
+      "Blow a whistle or make noise in groups of three (SOS signal).",
+      "Find or build a temporary shelter before dark.",
+      "Conserve your water and energy."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Kitchen Grease Fire",
+    "keywords": ["grease fire", "oil fire", "stove fire", "kitchen fire"],
+    "steps": [
+      "Never use water on a grease fire; it will cause an explosion.",
+      "Turn off the heat source if it is safe to do so.",
+      "Cover the pan with a metal lid or a cookie sheet to smother the fire.",
+      "Use a Class B dry chemical fire extinguisher if necessary.",
+      "If the fire spreads, evacuate and call emergency services."
+    ],
+    "severity": "high",
+    "category": "fire"
+  },
+  {
+    "title": "Panic Attack",
+    "keywords": ["panic attack", "anxiety", "hyperventilating", "fear"],
+    "steps": [
+      "Focus on slow, deep breaths: inhale for 4, hold for 4, exhale for 4.",
+      "Remind yourself that this is temporary and you are safe.",
+      "Find a quiet place to sit down if possible.",
+      "Use the 5-4-3-2-1 technique: identify 5 things you see, 4 you feel, etc.",
+      "Stay with the person and offer calm reassurance."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Gas Leak (Smell of Gas)",
+    "keywords": ["gas leak", "smell of gas", "natural gas", "rotten eggs"],
+    "steps": [
+      "Evacuate everyone from the building immediately.",
+      "Do not use light switches, phones, or anything that could cause a spark.",
+      "Leave the door open as you exit.",
+      "Call the gas company or emergency services from outside.",
+      "Do not re-enter until professionals declare it safe."
+    ],
+    "severity": "high",
+    "category": "fire"
+  },
+  {
+    "title": "Heat Stroke",
+    "keywords": ["heat stroke", "overheating", "extreme heat", "fainting"],
+    "steps": [
+      "Move the person to a cool, shaded area immediately.",
+      "Call emergency services; heat stroke is a medical emergency.",
+      "Cool the person down with cold water, wet cloths, or ice packs.",
+      "Focus cooling on the neck, armpits, and groin.",
+      "Do not give them fluids if they are unconscious or confused."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Lightning Storm (Outdoors)",
+    "keywords": ["lightning", "thunderstorm", "storm safety", "stuck outside"],
+    "steps": [
+      "Seek shelter in a fully enclosed building or a hard-top vehicle.",
+      "Avoid open fields, tall trees, and isolated structures.",
+      "Stay away from water bodies and metal objects.",
+      "If no shelter is available, crouch low on the balls of your feet.",
+      "Wait 30 minutes after the last thunder before leaving shelter."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Active Shooter (Run, Hide, Fight)",
+    "keywords": ["active shooter", "gunshots", "attack", "violence"],
+    "steps": [
+      "RUN: Have an escape route and leave your belongings behind.",
+      "HIDE: Find a place out of the shooter's view and lock/blockade the door.",
+      "Stay quiet and silence your mobile phone.",
+      "FIGHT: As a last resort, attempt to disrupt or incapacitate the shooter.",
+      "Call emergency services when it is safe to do so."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Snake Bite",
+    "keywords": ["snake bite", "venomous snake", "bitten by snake"],
+    "steps": [
+      "Keep the victim calm and still to slow the spread of venom.",
+      "Remove jewelry or tight clothing before swelling starts.",
+      "Keep the bitten area at or below the level of the heart.",
+      "Clean the wound but do not flush it with water.",
+      "Seek medical help immediately; do not try to suck out venom."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Tsunami Warning",
+    "keywords": ["tsunami", "tidal wave", "ocean rising", "coast safety"],
+    "steps": [
+      "Move inland to higher ground immediately.",
+      "Do not wait for an official warning if you feel a strong earthquake.",
+      "Stay away from the beach and coastal areas.",
+      "Follow evacuation routes marked by local authorities.",
+      "Stay at high ground until officials say it is safe to return."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Phone Battery Dying in Danger",
+    "keywords": ["battery low", "phone dying", "no power", "emergency contact"],
+    "steps": [
+      "Lower screen brightness and turn on power-saving mode.",
+      "Turn off non-essential apps, Bluetooth, and GPS if not needed.",
+      "Send a quick text with your location to a trusted contact.",
+      "Keep the phone inside your clothing to keep the battery warm.",
+      "Only use the phone for essential emergency calls."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Car Accident (Immediate)",
+    "keywords": ["car accident", "car crash", "collision", "hit and run"],
+    "steps": [
+      "Check yourself and passengers for injuries.",
+      "If safe, move the vehicle out of traffic to the side of the road.",
+      "Turn on hazard lights and set up flares or cones.",
+      "Call emergency services to report the accident.",
+      "Exchange information with other drivers and take photos."
+    ],
+    "severity": "high",
+    "category": "travel"
+  },
+  {
+    "title": "Seizure",
+    "keywords": ["seizure", "convulsion", "fit", "epilepsy"],
+    "steps": [
+      "Gently help the person to the floor and clear nearby objects.",
+      "Place something soft under their head.",
+      "Do not restrain the person or put anything in their mouth.",
+      "Turn the person onto their side to keep their airway clear.",
+      "Time the seizure; call for help if it lasts longer than 5 minutes."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Flood (Rising Water)",
+    "keywords": ["flood", "water rising", "heavy rain", "inundation"],
+    "steps": [
+      "Move to the highest level of the building.",
+      "Do not walk or drive through moving water.",
+      "Turn off utilities at the main switches if safe to do so.",
+      "Avoid contact with floodwater as it may be contaminated.",
+      "Stay tuned to local news for evacuation orders."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Allergic Reaction (Anaphylaxis)",
+    "keywords": ["allergic reaction", "anaphylaxis", "hives", "swelling"],
+    "steps": [
+      "Call emergency services immediately.",
+      "Ask if the person has an epinephrine auto-injector (EpiPen).",
+      "Help them use the injector if they are unable.",
+      "Have the person lie down with their legs elevated.",
+      "Monitor their breathing until medical help arrives."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Lost Child in Public",
+    "keywords": ["lost child", "missing child", "child lost", "separation"],
+    "steps": [
+      "Stay in the immediate area where you last saw the child.",
+      "Notify nearby staff, security, or police immediately.",
+      "Provide a detailed description of the child's clothing and features.",
+      "Check high-risk areas like water, stairs, or exits first.",
+      "Call emergency services if the child is not found quickly."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Hypothermia",
+    "keywords": ["hypothermia", "cold exposure", "freezing", "shivering"],
+    "steps": [
+      "Move the person out of the cold and into a warm, dry place.",
+      "Remove any wet clothing gently.",
+      "Wrap the person in blankets, focusing on the chest, neck, and head.",
+      "Provide warm, non-alcoholic beverages if they are conscious.",
+      "Do not apply direct heat like hot water or heating pads."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Dog Attack",
+    "keywords": ["dog attack", "aggressive dog", "biting dog", "canine"],
+    "steps": [
+      "Stay calm and do not run; running triggers the chase instinct.",
+      "Avoid direct eye contact and stand still like a tree.",
+      "If the dog attacks, use an object like a bag or jacket as a shield.",
+      "If knocked down, curl into a ball and protect your neck and ears.",
+      "Wash any bites with soap and water and seek medical help."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Rip Current (Swimming)",
+    "keywords": ["rip current", "undertow", "ocean current", "swimming danger"],
+    "steps": [
+      "Do not fight the current; it will exhaust you.",
+      "Swim parallel to the shore until you are out of the current.",
+      "If you cannot escape, tread water and face the shore.",
+      "Wave your arms and yell for help.",
+      "Once free, swim at an angle away from the current toward shore."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Poisoning (Ingested)",
+    "keywords": ["poisoning", "swallowed poison", "chemical ingestion", "toxic"],
+    "steps": [
+      "Identify what was swallowed and how much.",
+      "Call the Poison Control Center or emergency services.",
+      "Do not induce vomiting unless told to do so by a professional.",
+      "If the person is unconscious, check their breathing.",
+      "Bring the container of the substance to the hospital."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Building Collapse",
+    "keywords": ["building collapse", "trapped under debris", "structure failure"],
+    "steps": [
+      "If trapped, try to move as little as possible to avoid raising dust.",
+      "Cover your mouth with a piece of clothing.",
+      "Tap on a pipe or wall so rescuers can hear you.",
+      "Use a whistle if available; shouting should be a last resort.",
+      "Save your energy and stay calm."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Suspected Stroke (F.A.S.T.)",
+    "keywords": ["stroke", "numbness", "speech slurred", "face drooping"],
+    "steps": [
+      "Face: Ask the person to smile. Does one side droop?",
+      "Arms: Ask them to raise both arms. Does one drift downward?",
+      "Speech: Ask them to repeat a simple phrase. Is it slurred?",
+      "Time: If any signs are present, call emergency services immediately.",
+      "Note the time when the symptoms first started."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Wildfire Proximity",
+    "keywords": ["wildfire", "forest fire", "brush fire", "evacuation"],
+    "steps": [
+      "Evacuate as soon as an order is given; do not wait.",
+      "Close all windows and doors to prevent sparks from entering.",
+      "Shut off gas and turn on outside lights to make your house visible.",
+      "Pack an emergency kit with essentials and documents.",
+      "Drive slowly with your headlights on through smoke."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Electric Shock",
+    "keywords": ["electric shock", "electrocution", "power line", "current"],
+    "steps": [
+      "Do not touch the person if they are still in contact with the source.",
+      "Turn off the power source or move the wire with a wooden object.",
+      "Call emergency services immediately.",
+      "Check for breathing and start CPR if necessary.",
+      "Treat any visible burns with dry, sterile bandages."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Flash Flood (Driving)",
+    "keywords": ["flash flood", "driving flood", "water on road"],
+    "steps": [
+      "Turn around, don't drown; never drive into flooded roads.",
+      "If your vehicle stalls in water, abandon it immediately.",
+      "Move to higher ground away from rivers and streams.",
+      "Avoid bridges over fast-moving water.",
+      "Stay in your car only if the water is not rising."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Burglary in Progress",
+    "keywords": ["burglary", "break-in", "intruder", "home safety"],
+    "steps": [
+      "If you are inside, stay quiet and hide in a locked room.",
+      "If you are outside, do not enter; go to a neighbor's and call police.",
+      "Try to remember a description of the intruder or their vehicle.",
+      "Do not confront the intruder.",
+      "Wait for the police to declare the home safe before moving."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Near Drowning",
+    "keywords": ["drowning", "stuck in water", "water emergency", "swimming"],
+    "steps": [
+      "Call for help immediately.",
+      "Reach or throw a flotation device; do not enter if not trained.",
+      "Once on land, check for breathing and a pulse.",
+      "Start CPR if the person is not breathing.",
+      "Keep the person warm and wait for emergency responders."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Animal Encounter (Bear)",
+    "keywords": ["bear encounter", "grizzly", "black bear", "wilderness safety"],
+    "steps": [
+      "Identify yourself by speaking in a low, calm voice.",
+      "Stay calm and do not scream or run.",
+      "Slowly back away diagonally; do not turn your back.",
+      "If the bear charges, use bear spray if available.",
+      "If attacked by a grizzly, play dead. If a black bear, fight back."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Heat Exhaustion",
+    "keywords": ["heat exhaustion", "dehydration", "weakness", "sweating"],
+    "steps": [
+      "Move to a cool, shaded, or air-conditioned place.",
+      "Drink cool water or sports drinks slowly.",
+      "Loosen clothing and apply cool, wet cloths to the skin.",
+      "Lie down and elevate your legs slightly.",
+      "If symptoms worsen or you vomit, seek medical attention."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Carbon Monoxide Leak",
+    "keywords": ["carbon monoxide", "CO leak", "silent killer", "gas alarm"],
+    "steps": [
+      "If the CO alarm sounds, evacuate everyone immediately.",
+      "Do not stop to open windows; just get out.",
+      "Check for symptoms: headache, dizziness, nausea, confusion.",
+      "Call emergency services from a safe location.",
+      "Do not re-enter until the building is cleared by professionals."
+    ],
+    "severity": "high",
+    "category": "fire"
+  },
+  {
+    "title": "Falling Through Ice",
+    "keywords": ["falling through ice", "ice safety", "frozen lake", "cold water"],
+    "steps": [
+      "Don't panic; try to keep your head above water.",
+      "Turn toward the direction you came from (the ice was strongest there).",
+      "Place your hands and arms on the ice and kick your feet hard.",
+      "Once out, crawl or roll away from the hole; do not stand up.",
+      "Seek warmth and dry clothes immediately."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Severe Burn (Heat)",
+    "keywords": ["burn", "fire burn", "scald", "heat injury"],
+    "steps": [
+      "Stop the burning process: move away from the heat source.",
+      "Cool the burn with cool (not cold) running water for 10-20 minutes.",
+      "Do not use ice, butter, or ointments on the burn.",
+      "Remove jewelry or tight clothing before swelling begins.",
+      "Cover the burn loosely with a clean, dry cloth or plastic wrap."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Avalanche (Trapped)",
+    "keywords": ["avalanche", "stuck in snow", "mountain safety", "buried"],
+    "steps": [
+      "Try to 'swim' to stay near the surface of the snow.",
+      "As the snow slows, push an arm toward the surface.",
+      "Clear an air pocket in front of your face with your other hand.",
+      "Stay calm and conserve your oxygen.",
+      "Wait for rescuers to locate you using your beacon or probing."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Chemical Spill (Home)",
+    "keywords": ["chemical spill", "toxic leak", "hazardous waste"],
+    "steps": [
+      "Evacuate the immediate area and ensure ventilation.",
+      "Identify the chemical if possible without direct contact.",
+      "Call the local hazardous materials team or emergency services.",
+      "If chemicals touch skin, flush with water for at least 15 minutes.",
+      "Remove contaminated clothing carefully."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Lost at Sea (Small Boat)",
+    "keywords": ["lost at sea", "stranded boat", "ocean survival"],
+    "steps": [
+      "Stay with the boat; it is easier to spot than a person.",
+      "Signal for help using flares, mirrors, or radio (VHF Channel 16).",
+      "Conserve your water and protect yourself from the sun.",
+      "Deploy a sea anchor to prevent drifting too fast.",
+      "Keep a sharp lookout for other vessels or aircraft."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Jellyfish Sting",
+    "keywords": ["jellyfish sting", "sea sting", "ocean injury"],
+    "steps": [
+      "Rinse the area with vinegar for at least 30 seconds.",
+      "Carefully remove any tentacles with tweezers; do not use bare hands.",
+      "Soak the area in hot water (not scalding) for 20-45 minutes.",
+      "Do not use fresh water, sand, or urine on the sting.",
+      "Seek help if there is an allergic reaction or difficulty breathing."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Lightning (Indoors)",
+    "keywords": ["lightning indoors", "storm safety", "electrical storm"],
+    "steps": [
+      "Stay off corded phones and electrical equipment.",
+      "Avoid plumbing, including sinks, baths, and faucets.",
+      "Stay away from windows and doors.",
+      "Do not lie on concrete floors or lean against concrete walls.",
+      "Wait until the storm has passed before using utilities."
+    ],
+    "severity": "low",
+    "category": "disaster"
+  },
+  {
+    "title": "Fracture (Broken Bone)",
+    "keywords": ["broken bone", "fracture", "bone injury", "splint"],
+    "steps": [
+      "Do not try to realign the bone.",
+      "Stop any bleeding by applying pressure with a clean cloth.",
+      "Immobilize the injured area using a splint or sling.",
+      "Apply ice packs to reduce swelling (do not put ice directly on skin).",
+      "Seek medical attention or call emergency services."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Lost in a Fog (Hiking)",
+    "keywords": ["lost in fog", "hiking safety", "poor visibility"],
+    "steps": [
+      "Stop moving immediately; you could walk off a ledge.",
+      "Check your compass or GPS if you have one.",
+      "Stay together if you are in a group.",
+      "Blow a whistle periodically to alert others.",
+      "Wait for the fog to clear before attempting to navigate."
+    ],
+    "severity": "medium",
+    "category": "survival"
+  },
+  {
+    "title": "Power Outage (Extended)",
+    "keywords": ["power outage", "blackout", "no electricity"],
+    "steps": [
+      "Keep refrigerator and freezer doors closed to preserve food.",
+      "Use flashlights instead of candles to avoid fire risk.",
+      "Turn off or disconnect appliances to avoid damage from surges.",
+      "Stay warm by dressing in layers or using a fireplace safely.",
+      "Check on elderly neighbors or those with medical equipment."
+    ],
+    "severity": "low",
+    "category": "disaster"
+  },
+  {
+    "title": "Poison Ivy / Oak Exposure",
+    "keywords": ["poison ivy", "poison oak", "itchy rash", "toxic plant"],
+    "steps": [
+      "Immediately wash the skin with soap and plenty of water.",
+      "Wash all clothing and tools that may have touched the plant.",
+      "Avoid scratching the rash to prevent infection.",
+      "Use calamine lotion or hydrocortisone cream to reduce itching.",
+      "Seek medical help if the rash is on your face or severe."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Snake Encounter (Wilderness)",
+    "keywords": ["snake encounter", "hiking safety", "rattlesnake"],
+    "steps": [
+      "Give the snake plenty of space and do not try to handle it.",
+      "Back away slowly and do not make sudden movements.",
+      "Do not throw rocks or sticks at the snake.",
+      "Most snakes will leave if they are not threatened.",
+      "Warn others in your group about the snake's location."
+    ],
+    "severity": "medium",
+    "category": "survival"
+  },
+  {
+    "title": "Severe Nosebleed",
+    "keywords": ["nosebleed", "bloody nose", "nasal bleeding"],
+    "steps": [
+      "Sit upright and lean your head slightly forward.",
+      "Pinch the soft part of your nose shut for 10-15 minutes.",
+      "Breathe through your mouth.",
+      "Apply an ice pack to the bridge of your nose.",
+      "If bleeding doesn't stop after 20 minutes, seek medical help."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Hostage Situation",
+    "keywords": ["hostage", "captured", "kidnapped", "violence"],
+    "steps": [
+      "Stay calm and be patient; your goal is to survive.",
+      "Follow instructions and avoid sudden movements.",
+      "Do not make eye contact or challenge the captors.",
+      "Try to build a rapport with the captors if possible.",
+      "If the police rescue you, drop to the floor and follow orders."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Travel Document Theft",
+    "keywords": ["stolen passport", "lost documents", "travel emergency"],
+    "steps": [
+      "Report the theft to the local police and get a report.",
+      "Contact your country's embassy or consulate immediately.",
+      "Provide copies of your documents if you have them.",
+      "Notify your airline and travel insurance company.",
+      "Monitor your accounts for identity theft."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Aggressive Animal (Wild)",
+    "keywords": ["wild animal", "attack risk", "rabies", "aggressive"],
+    "steps": [
+      "Do not turn your back or run.",
+      "Make yourself look as large as possible.",
+      "Make loud noises to scare the animal away.",
+      "Keep children and pets close to you.",
+      "Slowly back away to a safe distance or into a vehicle."
+    ],
+    "severity": "medium",
+    "category": "survival"
+  },
+  {
+    "title": "Frostbite",
+    "keywords": ["frostbite", "frozen skin", "cold injury", "numbness"],
+    "steps": [
+      "Get out of the cold and into a warm area.",
+      "Do not rub the affected area; it can damage the tissue.",
+      "Gently warm the area in lukewarm (not hot) water.",
+      "Wrap the area loosely in sterile dressings.",
+      "Seek medical attention as soon as possible."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Vehicle Submerged in Water",
+    "keywords": ["car in water", "submerged car", "sinking vehicle"],
+    "steps": [
+      "Stay calm and act quickly; you have about 30-60 seconds.",
+      "Unbuckle your seatbelt and help others with theirs.",
+      "Open or break a window immediately.",
+      "Exit through the window and swim to the surface.",
+      "If the window won't open, wait for the car to fill to equalize pressure."
+    ],
+    "severity": "high",
+    "category": "travel"
+  },
+  {
+    "title": "Crowd Crush Risk",
+    "keywords": ["crowd crush", "stampede", "compacted crowd"],
+    "steps": [
+      "Keep your hands in front of your chest like a boxer to protect ribs.",
+      "Move with the crowd, never against it.",
+      "Stay on your feet; if you fall, try to get up immediately.",
+      "Move diagonally toward the edges of the crowd.",
+      "Avoid walls, pillars, or fences where you could be trapped."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Dehydration (Survival)",
+    "keywords": ["dehydration", "no water", "survival thirsty"],
+    "steps": [
+      "Stop physical activity and rest in the shade.",
+      "Keep your mouth closed to reduce moisture loss.",
+      "Do not eat if you have no water; digestion requires fluid.",
+      "Try to collect dew or rainwater if possible.",
+      "Monitor your urine color; dark means severe dehydration."
+    ],
+    "severity": "medium",
+    "category": "survival"
+  },
+  {
+    "title": "Chemical Burn (Skin)",
+    "keywords": ["chemical burn", "acid burn", "toxic skin"],
+    "steps": [
+      "Brush any dry powder off the skin with a protected hand.",
+      "Flush the area with cool running water for at least 20 minutes.",
+      "Remove any contaminated jewelry or clothing.",
+      "Cover the burn loosely with a sterile dressing.",
+      "Seek medical help immediately."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Volcano Ashfall",
+    "keywords": ["volcano", "ashfall", "eruption", "air quality"],
+    "steps": [
+      "Stay indoors with all windows and doors closed.",
+      "Wear a mask or damp cloth over your nose and mouth.",
+      "Protect your eyes with goggles if you must go outside.",
+      "Keep your skin covered with long clothing.",
+      "Listen to local authorities for evacuation updates."
+    ],
+    "severity": "medium",
+    "category": "disaster"
+  },
+  {
+    "title": "Sandstorm / Dust Storm",
+    "keywords": ["sandstorm", "dust storm", "visibility low", "desert safety"],
+    "steps": [
+      "If driving, pull off the road and turn off all lights.",
+      "Stay inside your vehicle and keep the windows closed.",
+      "Cover your face with a cloth or mask to protect your lungs.",
+      "Protect your eyes with goggles or glasses.",
+      "Wait for the storm to pass; visibility can be zero."
+    ],
+    "severity": "medium",
+    "category": "disaster"
+  },
+  {
+    "title": "Aggressive Person (Confrontation)",
+    "keywords": ["aggressive person", "angry stranger", "conflict", "safety"],
+    "steps": [
+      "Stay calm and keep a safe distance.",
+      "Use a soft, non-threatening voice to de-escalate.",
+      "Avoid challenging them or using aggressive body language.",
+      "Look for an exit and leave the situation as soon as possible.",
+      "Call for help if you feel you are in immediate danger."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Bee / Wasp Sting",
+    "keywords": ["bee sting", "wasp sting", "insect bite", "sting"],
+    "steps": [
+      "Remove the stinger by scraping it with a credit card (don't squeeze).",
+      "Wash the area with soap and water.",
+      "Apply a cold pack to reduce swelling.",
+      "Use calamine lotion or antihistamines for itching.",
+      "Seek help if there is any sign of an allergic reaction."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Stranded in Snow (Vehicle)",
+    "keywords": ["stuck in snow", "car stranded", "winter survival"],
+    "steps": [
+      "Stay in your vehicle; it is your best shelter.",
+      "Clear the exhaust pipe to prevent carbon monoxide poisoning.",
+      "Run the engine for 10 minutes every hour for heat.",
+      "Tie a brightly colored cloth to the antenna to signal for help.",
+      "Exercise in place to keep your body warm."
+    ],
+    "severity": "high",
+    "category": "travel"
+  },
+  {
+    "title": "Lost in a City (Night)",
+    "keywords": ["lost city", "unsafe night", "wrong neighborhood"],
+    "steps": [
+      "Enter an open business or hotel to get your bearings.",
+      "Do not look lost; walk with purpose and confidence.",
+      "Avoid using your phone openly while walking.",
+      "Call a reputable taxi service or ride-share app.",
+      "Ask staff for directions rather than people on the street."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Drinking Water Contamination",
+    "keywords": ["dirty water", "boil notice", "contaminated water"],
+    "steps": [
+      "Do not drink the tap water until it is cleared by officials.",
+      "Boil water for at least one minute before cooling and using.",
+      "Use bottled water for drinking and brushing teeth.",
+      "Avoid using ice made from tap water.",
+      "Stock up on a 3-day supply of bottled water."
+    ],
+    "severity": "medium",
+    "category": "disaster"
+  },
+  {
+    "title": "Nuclear Emergency (Radiation)",
+    "keywords": ["nuclear", "radiation", "fallout", "shelter in place"],
+    "steps": [
+      "Get inside a building immediately; choose the basement or center.",
+      "Stay away from outer walls and roofs.",
+      "Close all windows, doors, and fireplace dampers.",
+      "Stay inside for at least 24 hours unless told otherwise.",
+      "Tune into emergency broadcasts for instructions."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Heat Wave (Extreme)",
+    "keywords": ["heat wave", "extreme heat", "summer safety"],
+    "steps": [
+      "Stay indoors in an air-conditioned environment.",
+      "Drink plenty of fluids even if you don't feel thirsty.",
+      "Wear lightweight, loose-fitting, and light-colored clothing.",
+      "Limit outdoor activity to early morning or evening.",
+      "Check on neighbors who do not have air conditioning."
+    ],
+    "severity": "medium",
+    "category": "disaster"
+  },
+  {
+    "title": "Stuck in a Hole (Survival)",
+    "keywords": ["stuck in hole", "trapped in crevice", "rescue needed"],
+    "steps": [
+      "Stay calm to conserve your energy and oxygen.",
+      "Check yourself for any injuries.",
+      "Call for help loudly and periodically.",
+      "Use a whistle or mirror if you have one.",
+      "Try to build a platform to sit on if there is water at the bottom."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Car Accident (Fire)",
+    "keywords": ["car fire", "burning car", "engine fire"],
+    "steps": [
+      "Pull over and turn off the engine immediately.",
+      "Get everyone out of the car and move at least 100 feet away.",
+      "Do not open the hood if smoke is coming from it.",
+      "Call emergency services.",
+      "Do not attempt to put it out yourself unless it's a very small fire."
+    ],
+    "severity": "high",
+    "category": "travel"
+  },
+  {
+    "title": "Eye Injury (Chemical)",
+    "keywords": ["chemical in eye", "eye burn", "irritation"],
+    "steps": [
+      "Flush the eye with clean water or saline for 15-20 minutes.",
+      "Hold the eyelid open while flushing.",
+      "Do not rub the eye.",
+      "Remove contact lenses if they don't come out during flushing.",
+      "Seek immediate medical attention."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Scuba Diving Emergency (Out of Air)",
+    "keywords": ["scuba", "out of air", "diving danger", "underwater"],
+    "steps": [
+      "Stay calm and do not hold your breath.",
+      "Signal 'Out of Air' to your dive buddy.",
+      "Use your buddy's secondary regulator (octopus).",
+      "Perform a controlled ascent together.",
+      "If alone, perform a CESA (Controlled Emergency Swimming Ascent)."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Landslide (Risk Area)",
+    "keywords": ["landslide", "mudslide", "mountain safety"],
+    "steps": [
+      "Stay alert for sounds of rumbling or moving debris.",
+      "Watch for changes in water flow or sudden increases in mud.",
+      "Move away from the path of the slide immediately.",
+      "If you cannot escape, curl into a ball and protect your head.",
+      "Stay away from the slide area until it is declared safe."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Kidnapping Attempt (Resistance)",
+    "keywords": ["kidnapping", "abduction", "attack", "safety"],
+    "steps": [
+      "Fight back as hard as you can.",
+      "Scream 'Fire!' or 'Call 911!' to get attention.",
+      "Do not let them move you to a second location.",
+      "Use your fingers to poke at their eyes or throat.",
+      "Try to leave evidence behind (hair, clothing threads)."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Suspicious Package",
+    "keywords": ["suspicious package", "bomb threat", "unattended bag"],
+    "steps": [
+      "Do not touch or move the package.",
+      "Move away from the area immediately.",
+      "Notify security or call emergency services.",
+      "Provide a description of the package and its location.",
+      "Keep others away until professionals arrive."
+    ],
+    "severity": "high",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Asthmatic Attack",
+    "keywords": ["asthma", "difficulty breathing", "wheezing"],
+    "steps": [
+      "Have the person sit upright and stay calm.",
+      "Ask if they have a rescue inhaler.",
+      "Help them use the inhaler (usually 1-2 puffs).",
+      "Monitor their breathing for improvement.",
+      "If symptoms persist or worsen, call emergency services."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Apartment Fire (High Rise)",
+    "keywords": ["high rise fire", "apartment fire", "stairwell evacuation"],
+    "steps": [
+      "Listen for building-wide announcements.",
+      "Use the stairs; never use the elevator during a fire.",
+      "Feel door handles before opening; if hot, stay inside.",
+      "If trapped, seal cracks around the door with wet towels.",
+      "Signal for help from a window using a bright cloth or light."
+    ],
+    "severity": "high",
+    "category": "fire"
+  },
+  {
+    "title": "Sunstroke (Prevention)",
+    "keywords": ["sunstroke", "heat safety", "beach safety"],
+    "steps": [
+      "Stay in the shade as much as possible.",
+      "Wear a wide-brimmed hat and sunglasses.",
+      "Apply broad-spectrum sunscreen frequently.",
+      "Stay hydrated with plenty of water.",
+      "Avoid heavy outdoor activities during peak sun hours (10 AM - 4 PM)."
+    ],
+    "severity": "low",
+    "category": "travel"
+  },
+  {
+    "title": "Bear Encounter (Safety)",
+    "keywords": ["bear", "hiking", "forest safety", "animal encounter"],
+    "steps": [
+      "Identify yourself by speaking calmly; don't scream.",
+      "Make yourself look larger by raising your arms.",
+      "Slowly back away while keeping your eyes on the bear.",
+      "Do not run; running triggers the chase instinct.",
+      "If the bear approaches, use bear spray if available."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Spider Bite (Venomous)",
+    "keywords": ["spider bite", "black widow", "brown recluse"],
+    "steps": [
+      "Wash the bite area with soap and water.",
+      "Apply a cold pack to the site.",
+      "Keep the bitten limb elevated if possible.",
+      "Try to identify the spider (but don't risk another bite).",
+      "Seek medical help if symptoms like muscle pain or swelling occur."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Falling into Deep Water",
+    "keywords": ["falling in water", "cannot swim", "water safety"],
+    "steps": [
+      "Stay calm and don't panic; panic leads to exhaustion.",
+      "Try to float on your back and tread water.",
+      "Call for help loudly.",
+      "Look for anything that floats to grab onto.",
+      "If you can, swim slowly toward the nearest edge or shore."
+    ],
+    "severity": "high",
+    "category": "survival"
+  },
+  {
+    "title": "Unsafe Neighborhood (Safety)",
+    "keywords": ["unsafe area", "crime zone", "danger"],
+    "steps": [
+      "Keep your valuables hidden and out of sight.",
+      "Stay in well-lit and populated areas.",
+      "Be aware of your surroundings; don't use headphones.",
+      "Walk with confidence and keep moving.",
+      "If you feel threatened, enter a public place immediately."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Sprain or Strain",
+    "keywords": ["sprain", "strain", "muscle injury", "joint pain"],
+    "steps": [
+      "Rest the injured area immediately.",
+      "Apply Ice to the site (20 minutes on, 20 minutes off).",
+      "Use Compression with a bandage to reduce swelling.",
+      "Elevate the injury above the level of the heart.",
+      "Avoid using the limb until it heals or a doctor checks it."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Electric Shock (Home)",
+    "keywords": ["electric shock", "outlet shock", "household danger"],
+    "steps": [
+      "Do not touch the victim if they are still in contact with power.",
+      "Turn off the main power switch if possible.",
+      "Use a non-conductive object (like a wooden broom) to move the source.",
+      "Check for breathing and pulse.",
+      "Call emergency services if the shock was severe or if they collapsed."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Blizzard (Stuck at Home)",
+    "keywords": ["blizzard", "winter storm", "snowed in"],
+    "steps": [
+      "Stay inside and keep warm.",
+      "Seal any drafts around doors and windows.",
+      "Use extra blankets and layers of clothing.",
+      "Monitor for signs of frostbite or hypothermia.",
+      "Ensure your vents are not blocked by snow to avoid CO poisoning."
+    ],
+    "severity": "medium",
+    "category": "disaster"
+  },
+  {
+    "title": "Aggressive Driver (Road Rage)",
+    "keywords": ["road rage", "aggressive driver", "car safety"],
+    "steps": [
+      "Do not engage or make eye contact.",
+      "Give the driver plenty of space to pass.",
+      "Lock your doors and stay inside the vehicle.",
+      "If they follow you, drive to a police station or public place.",
+      "Call the police and report the vehicle description."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Nosebleed (Persistent)",
+    "keywords": ["bloody nose", "nose bleed", "nasal safety"],
+    "steps": [
+      "Sit up straight and lean your head forward.",
+      "Pinch your nose firmly for 10 minutes without stopping.",
+      "Apply a cold compress to the bridge of your nose.",
+      "Do not lie flat or lean your head back.",
+      "If it lasts longer than 20 minutes, see a doctor."
+    ],
+    "severity": "low",
+    "category": "medical"
+  },
+  {
+    "title": "Suspicious Activity (Reporting)",
+    "keywords": ["suspicious activity", "crime report", "safety"],
+    "steps": [
+      "Stay at a safe distance and do not confront.",
+      "Observe details: person's features, clothing, or vehicle.",
+      "Note the time and location accurately.",
+      "Call the police non-emergency line or 911 if immediate.",
+      "Share your observations clearly and concisely."
+    ],
+    "severity": "low",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Severe Heat (Vehicle)",
+    "keywords": ["hot car", "vehicle heat", "overheating"],
+    "steps": [
+      "Never leave children or pets in a parked car.",
+      "Open all windows to vent hot air before getting in.",
+      "Use sunshades to keep the interior cooler.",
+      "Keep plenty of water in the car for passengers.",
+      "If your car overheats, pull over and turn off the engine."
+    ],
+    "severity": "medium",
+    "category": "travel"
+  },
+  {
+    "title": "Animal Bite (Rabies Risk)",
+    "keywords": ["animal bite", "rabies", "dog bite", "stray"],
+    "steps": [
+      "Wash the wound thoroughly with soap and water.",
+      "Apply pressure to stop any bleeding.",
+      "Use a sterile bandage to cover the bite.",
+      "Identify the animal and its owner if possible.",
+      "Seek medical help immediately to check for rabies or infection."
+    ],
+    "severity": "high",
+    "category": "medical"
+  },
+  {
+    "title": "Lost in a Mall (Child)",
+    "keywords": ["lost child mall", "separated from parents"],
+    "steps": [
+      "Stay exactly where you are and don't wander.",
+      "Find a 'safe' person like a store clerk or security guard.",
+      "Do not go with a stranger, even if they say they will help.",
+      "Memorize your parent's phone number and full name.",
+      "Wait for your parents or the police to find you."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Home Fire (Small)",
+    "keywords": ["small fire", "fire extinguisher", "household fire"],
+    "steps": [
+      "Alert everyone in the house immediately.",
+      "Use a fire extinguisher only if the fire is very small.",
+      "Follow the PASS method: Pull, Aim, Squeeze, Sweep.",
+      "Keep your back to an exit so you can escape quickly.",
+      "If the fire grows, leave and call emergency services."
+    ],
+    "severity": "medium",
+    "category": "fire"
+  },
+  {
+    "title": "Dehydration (Heat Wave)",
+    "keywords": ["dehydration", "extreme heat", "no water"],
+    "steps": [
+      "Drink water or electrolyte solutions regularly.",
+      "Avoid caffeine or alcohol, which can dehydrate you.",
+      "Eat foods with high water content, like fruit.",
+      "Stay out of the sun during peak hours.",
+      "Monitor for signs like dark urine or dizziness."
+    ],
+    "severity": "medium",
+    "category": "medical"
+  },
+  {
+    "title": "Public Harassment (Victim)",
+    "keywords": ["harassment", "public safety", "unsafe"],
+    "steps": [
+      "Do not engage with the harasser.",
+      "Move toward a crowded area or a store.",
+      "Make eye contact with someone nearby and ask for help.",
+      "If you feel unsafe, call a friend or emergency services.",
+      "Report the incident to transit staff or police."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Stuck in Mud (Vehicle)",
+    "keywords": ["stuck in mud", "vehicle offroad", "car stuck"],
+    "steps": [
+      "Do not keep spinning your tires; it will make it deeper.",
+      "Clear the mud away from the tires with a shovel.",
+      "Place boards, floor mats, or rocks under the tires for traction.",
+      "Keep the steering wheel straight.",
+      "Gently rock the car back and forth to gain momentum."
+    ],
+    "severity": "low",
+    "category": "travel"
+  },
+  {
+    "title": "Electric Power Line Down",
+    "keywords": ["downed power line", "electrical hazard", "storm damage"],
+    "steps": [
+      "Stay at least 35 feet away from any downed line.",
+      "Never touch a wire or anything it's touching.",
+      "If a wire falls on your car, stay inside.",
+      "Call emergency services and the power company.",
+      "Warn others to keep their distance."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Flash Flood (Walking)",
+    "keywords": ["flash flood", "water safety", "walking in flood"],
+    "steps": [
+      "Avoid walking through moving water; 6 inches can knock you down.",
+      "Stay away from drainage channels and steep valleys.",
+      "Seek higher ground immediately.",
+      "Do not try to cross a flooded stream on foot.",
+      "Be aware of hidden debris or open manholes under water."
+    ],
+    "severity": "high",
+    "category": "disaster"
+  },
+  {
+    "title": "Panic in a Crowd",
+    "keywords": ["crowd panic", "crush risk", "safety in crowds"],
+    "steps": [
+      "Stay calm and keep your balance.",
+      "Move with the flow of the crowd.",
+      "Do not fight against the movement.",
+      "Try to reach an exit or the edge of the crowd.",
+      "Protect your chest with your arms to maintain breathing room."
+    ],
+    "severity": "medium",
+    "category": "personal_safety"
+  },
+  {
+    "title": "Snake Bite (Prevention)",
+    "keywords": ["snake safety", "wilderness hiking", "bite prevention"],
+    "steps": [
+      "Wear sturdy boots and long pants in tall grass.",
+      "Stick to established trails while hiking.",
+      "Watch where you place your feet and hands.",
+      "Check under rocks or logs before sitting or reaching.",
+      "Be particularly careful during the early morning or evening."
+    ],
+    "severity": "low",
+    "category": "survival"
+  },
+  {
+    "title": "Lost Document (Travel)",
+    "keywords": ["lost passport", "lost id", "travel docs"],
+    "steps": [
+      "Contact your local consulate or embassy immediately.",
+      "Keep digital copies of all your documents in the cloud.",
+      "Report the loss to local police if it was stolen.",
+      "Carry a small amount of emergency cash separately.",
+      "Notify your bank if cards were also lost."
+    ],
+    "severity": "low",
+    "category": "travel"
+  }
+]
+
+    
